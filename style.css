@@ -1,0 +1,39 @@
+*
+{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    .parent-elem {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-around;
+        align-items: flex-start;
+        width: 500px;
+        height: 500px;
+        background-color: rgb(189, 23, 131);
+    }
+
+    .parent-elem_child {
+        width: 100px;
+        height: 100px;
+        background-color: rgb(48, 164, 19);
+        margin: 10px;
+    }
+
+    .parent-elem_child:nth-child(odd) {
+        background-color: rgb(20, 23, 20);
+        width: 150px;
+        height: 100px;
+    }
+
+    .parent-elem_child:nth-child(even) {
+        background-color: lightpink;
+        position: relative;
+    }
+
+    .parent-elem_child:hover {
+        background-color: yellow;
+        transform: scale(1.2);
+        transition: all 0.3s ease-in-out;
+    }
+}

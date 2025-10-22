@@ -1,0 +1,154 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background: #f8f9fc;
+  color: #1a1a1a;
+}
+
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 80px;
+  background: #fff;
+}
+
+.logo {
+  font-weight: 700;
+  font-size: 20px;
+}
+.logo span {
+  color: #3a6cf4;
+}
+
+.navbar ul {
+  display: flex;
+  list-style: none;
+  gap: 30px;
+}
+
+.navbar a {
+  text-decoration: none;
+  color: #1a1a1a;
+  font-weight: 500;
+}
+
+
+.hero {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 80px;
+  background: #f9fafc;
+}
+
+.hero-text {
+  max-width: 45%;
+}
+
+.hero-text .subtitle {
+  color: #3a6cf4;
+  font-weight: 600;
+}
+
+.hero-text h1 {
+  font-size: 42px;
+  margin: 10px 0;
+}
+
+.hero-text .desc {
+  color: #555;
+  margin-bottom: 20px;
+  line-height: 1.6;
+}
+
+.hero-text button {
+  background: #ff7043;
+  color: white;
+  border: none;
+  padding: 12px 25px;
+  border-radius: 5px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.hero-image img {
+  width: 400px;
+}
+
+/* Services */
+.services {
+  text-align: center;
+  padding: 80px 60px;
+  background: #fff;
+}
+
+.services h3 {
+  color: #3a6cf4;
+}
+
+.services h2 {
+  margin: 10px 0 40px;
+}
+
+.service-boxes {
+  display: flex;
+  justify-content: center;
+  gap: 50px;
+}
+
+.service {
+  background: #f8f9fc;
+  padding: 30px;
+  border-radius: 12px;
+  width: 250px;
+  transition: 0.3s;
+}
+
+.service:hover {
+  transform: translateY(-5px);
+}
+
+.service .icon {
+  font-size: 30px;
+  color: #ff7043;
+  margin-bottom: 10px;
+}
+
+/* Stats */
+.stats {
+  display: flex;
+  justify-content: center;
+  gap: 100px;
+  padding: 60px 0;
+  background: #f9fafc;
+}
+
+.stat h2 {
+  color: #3a6cf4;
+}
+
+.stat p {
+  color: #555;
+}
+
+/* About */
+.about {
+  text-align: center;
+  padding: 80px;
+}
+
+.about h3 {
+  color: #3a6cf4;
+}
+
+.about h2 {
+  font-size: 30px;
+  margin-top: 10px;
+}
